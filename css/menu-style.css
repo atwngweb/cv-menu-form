@@ -1,0 +1,28 @@
+.menu {
+    margin-top: 10px;
+    background-color: aqua;
+    padding: 0 50px;
+    font-size: 0;
+}
+
+.menu li {
+    display: inline-block;
+}
+
+.menu li a {
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 24px;
+    display: inline-block;
+    padding: 30px;
+}
+
+.menu .active {
+    background-color: white;
+}
+
+.menu .active a {
+    color: black;
+}
+
+
