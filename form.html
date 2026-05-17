@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/form.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Register</h1>
+        <form class="form-register">
+            <div class="form-group">
+                <label>
+                    <span class="form-label">Display Name</span>
+                    <input type="text" name="name" class="text-input"spellcheck="false">
+                </label>
+            </div>
+            <div class="form-group">
+                <label>
+                    <span class="form-label">Email</span>
+                    <input type="email" name="email" class="text-input"spellcheck="false">
+                </label>
+            </div>
+            <div class="form-group">
+                <label>
+                    <span class="form-label">Phone Number</span>
+                    <input type="tel" name="phone-number" class="text-input"
+                    spellcheck="false">
+                </label>
+            </div>
+            <div class="form-group">
+                <label>
+                    <span class="form-label">Password</span>
+                    <input type="password" name="password" class="text-input">
+                </label>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <span class="form-label">Confirm Password</span>
+                    <input type="password" name="confirm-password" class="text-input">
+                </label>
+            </div>
+            <div class="form-group">
+                <span class="form-label">Gender</span>
+                <label class="opt">
+                    <input type="radio" name="gender">
+                    <span>Male</span>
+                </label>
+                <label class="opt">
+                    <input type="radio" name="gender">
+                    <span>Female</span>
+                </label>
+                <label class="opt">
+                    <input type="radio" name="gender">
+                    <span>Other</span>
+                </label>
+            </div>
+            <div class="form-group">
+                <label>
+                    <span class="form-label">Date of Birth</span>
+                    <input type="date" name="date-of-birth" class="text-input">
+                </label>
+            </div>
+            <div class="form-group">
+                <label>
+                    <span class="form-label">Address</span>
+                    <input type="text" name="adddress" class="text-input">
+                </label>
+            </div>
+            <div class="up-avatar">
+                <span class="form-label">Profile Picture (Avatar)</span>
+                <label>
+                    <img class="img-avatar" src="./img/img-avatar.jpg" alt="">
+                    <input type="file" class="avatar-input">
+                </label>
+            </div>
+            <div class="form-group">
+                <span class="form-label">Communication Preferences</span>
+                <label class="opt">
+                    <input type="checkbox" name="checkbox">
+                    <span class="options">Subscribe to Newsletter (Nhận bản tin định kỳ)</span>
+                    
+                </label>
+                <label class="opt">
+                    <input type="checkbox" name="checkbox">
+                    <span class="options">Receive Promotional Emails (Nhận thông tin khuyến mãi)</span>
+                    
+                </label>
+                <label class="opt">
+                    <input type="checkbox" name="checkbox">
+                    <span class="options">Get Product Updates (Nhận cập nhật sản phẩm mới)</span>
+                    
+                </label>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>
